@@ -3,7 +3,7 @@ Welcome to the sequence wiki!
 # News
 
 **2017-01-07 - Sequence v2.2** which focuses on correctness under error conditions and code coverage. Brings overall
-code coverage of the entire project to 100% line coverage. Fixes minor bugs and inconsistencies under error conditions,
+code coverage of the entire project to 98% line coverage. Fixes minor bugs and inconsistencies under error conditions,
 such as correct exceptions being thrown for index out of bounds in primitive collections, as well as several cases of
 unnecessary boxing in primitive collections and sequences.
 
